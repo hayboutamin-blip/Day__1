@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <math.h>
 
 int  main()
 {
@@ -10,9 +11,9 @@ int  main()
     printf("entrer 2er nombre: ");
     scanf("%f",&b);
     printf("entrer 3er nombre: ");
-    scanf("%f",&b);
+    scanf("%f",&c);
 
-    M_g = pow(a * b * c,3);
+    M_g = pow(a*b*c, 1/3);
 
-    printf("le Moyenne est: ",M_g);
+    printf("le Moyenne est: %.2f ",M_g);
 }
